@@ -1,0 +1,11 @@
+<h2>Lista de Pokémon</h2>
+
+<ul>
+  @for (pokemon of pokemons; track pokemon.name) {
+    <li>
+      <strong>{{ pokemon.name }}</strong><br>
+      URL: {{ pokemon.url }}<br>
+      ID: {{ getPokemonId(pokemon.url) }}
+    </li>
+  }
+</ul>
