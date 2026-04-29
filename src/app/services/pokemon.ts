@@ -7,6 +7,9 @@ interface Pokemon {
   url: string;
 }
 
+
+
+
 interface PokemonResponse {
   count: number;
   next: string;
